@@ -1,0 +1,4 @@
+# .github/CODEOWNERS
+# Settings that decide what Claude Code may do here. Changes should be reviewed by the owner.
+/.claude/            @Majestic100
+/.github/            @Majestic100
